@@ -1,0 +1,43 @@
+# Env
+venv
+
+# Python
+__pycache__
+.ipynb_checkpoints
+
+# Assignment 2 generated
+a2/code/utils/datasets
+a2/code/saved_params*
+a2/code/saved_state*
+a2/code/word_vectors.png
+a2/code/assignment2.zip
+
+# Assignemnt 3 generated
+a3/code/results
+a3/code/assignment3.zip
+
+# Assignment 4 generated
+a4/code/src.model
+a4/code/src.vocab
+a4/code/tgt.model
+a4/code/tgt.vocab
+a4/code/vocab.json
+a4/code/model.bin
+a4/code/model.bin.optim
+a4/code/runs
+a4/code/outputs/test_outputs.txt
+a4/code/assignment4.zip
+
+# Assignment 5 generated
+a5/code/vanilla.model.params
+a5/code/vanilla.nopretrain.dev.predictions
+a5/code/vanilla.nopretrain.test.predictions
+a5/code/vanilla.pretrain.params
+a5/code/vanilla.finetune.params
+a5/code/vanilla.pretrain.dev.predictions
+a5/code/vanilla.pretrain.test.predictions
+a5/code/synthesizer.pretrain.params
+a5/code/synthesizer.finetune.params
+a5/code/synthesizer.pretrain.dev.predictions
+a5/code/synthesizer.pretrain.test.predictions
+a5/code/assignment5_submission.zip
